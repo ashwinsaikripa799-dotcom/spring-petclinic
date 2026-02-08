@@ -1,4 +1,3 @@
-@@ -1,175 +1,20 @@
 # Spring PetClinic Sample Application [![Build Status](https://github.com/spring-projects/spring-petclinic/actions/workflows/maven-build.yml/badge.svg)](https://github.com/spring-projects/spring-petclinic/actions/workflows/maven-build.yml)[![Build Status](https://github.com/spring-projects/spring-petclinic/actions/workflows/gradle-build.yml/badge.svg)](https://github.com/spring-projects/spring-petclinic/actions/workflows/gradle-build.yml)
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/spring-projects/spring-petclinic) [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=7517918)
@@ -189,8 +188,3 @@ The project also features CI/CD automation using **Jenkins** and build managemen
 - Git & GitHub
 - HTML/CSS (frontend templates)
 - H2 / MySQL Database
-
-## How to Run Locally
-1. Clone the repository:
-```bash
-git clone https://github.com/ashwin1707-Dcotcom/spring-petclinic.git
